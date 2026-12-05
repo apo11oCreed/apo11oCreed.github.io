@@ -1,5 +1,6 @@
 .figure {
   margin: 1rem 0;
+  container-name: figure;
 }
 
 .figure img {
@@ -11,4 +12,11 @@
   font-size: 0.875rem;
   margin-top: 0.5rem;
   font-style: italic;
+}
+
+@container figure style(--content-context: project) {
+  .figure figcaption {
+    border-inline-start: 2px solid var(--secondary-color);
+    padding-inline-start: 0.75rem;
+  }
 }
