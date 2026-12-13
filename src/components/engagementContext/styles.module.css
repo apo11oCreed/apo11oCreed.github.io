@@ -1,3 +1,7 @@
+.wrapper {
+    container-name: engagement;
+}
+
 .wrapper:has(small) {
     position: relative;
     padding-left: 2rem;
@@ -10,12 +14,18 @@
     position: absolute;
     top: 0;
     left: 0;
-    border-left: 1px solid oklch(from var(--primary-color) calc(l + 0.1) c h);
-    margin-left: 1rem;
+    
 }
 
 .wrapper em {
     color: var(--primary-color);
     font-size: 0.9rem;
     opacity: 0.8;
+}
+
+@container engagement style(--content-context: project){
+    .wrapper:has(small):before {
+        border-left: 1px solid oklch(from var(--primary-color) calc(l + 0.1) c h);
+        margin-left: 1rem;
+    }
 }
